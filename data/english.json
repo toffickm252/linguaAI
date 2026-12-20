@@ -1,0 +1,351 @@
+{
+    "_comment": "Akoma 90 English starter pack (20 words). Words progress from Level 1 (simple 3-letter sounds) -> Level 2 (consonant blends & long vowels) -> Level 3 (tricky spellings & 2-syllable words).",
+    "language_code": "eng",
+    "language_name": "English",
+    "status": "active",
+    "asr_codes": {
+        "whisper": "en",
+        "mms": "eng",
+        "khaya": null
+    },
+    "units": [
+        {
+            "unit_id": "eng-open-e",
+            "title": "Shared Sound ɛ (Open 'e' as in bed)",
+            "shared_symbol": "ɛ",
+            "bridge_note": "This open-mid 'ɛ' sound appears across English, Twi (e.g., ɛte sɛn), and Ga (e.g., mɛni).",
+            "_progression_comment": "Progression: #1-6 build simple 3-letter 'ɛ' recognition -> #7-8 introduce consonant blends (sk, st) -> #9-10 teach tricky spellings ('ea' and 'ie') that still sound like 'ɛ'.",
+            "words": [
+                {
+                    "id": "eng_bed",
+                    "level": 1,
+                    "progression_note": "Step 1 (Easy): Simple 3-letter word introducing the core 'ɛ' sound.",
+                    "text": "bed",
+                    "phonetic": "/bɛd/",
+                    "focus_sound": "ɛ",
+                    "meaning": "A piece of furniture for sleeping.",
+                    "example": "I go to bed early.",
+                    "watch_out": [
+                        "bad",
+                        "bid"
+                    ],
+                    "tip_child": "Open your mouth a little and say 'b-eh-d' — bed!",
+                    "tip_adult": "Use a crisp open-mid /ɛ/, not the wider /æ/ in 'bad'."
+                },
+                {
+                    "id": "eng_pen",
+                    "level": 1,
+                    "progression_note": "Step 2 (Easy): Repeats 'ɛ' with a soft starting 'p' and nasal ending 'n'.",
+                    "text": "pen",
+                    "phonetic": "/pɛn/",
+                    "focus_sound": "ɛ",
+                    "meaning": "A tool used for writing with ink.",
+                    "example": "Write your name with a pen.",
+                    "watch_out": [
+                        "pan",
+                        "pin"
+                    ],
+                    "tip_child": "Start with a soft puff of air 'p', then 'eh-n' — pen!",
+                    "tip_adult": "Keep the vowel at open-mid /ɛ/, distinct from 'pin' (/ɪ/) and 'pan' (/æ/)."
+                },
+                {
+                    "id": "eng_ten",
+                    "level": 1,
+                    "progression_note": "Step 3 (Easy): Rhymes with 'pen' to reinforce muscle memory on '-en'.",
+                    "text": "ten",
+                    "phonetic": "/tɛn/",
+                    "focus_sound": "ɛ",
+                    "meaning": "The number 10.",
+                    "example": "Count from one to ten.",
+                    "watch_out": [
+                        "tan",
+                        "tin"
+                    ],
+                    "tip_child": "Tap your tongue for 't', then say 'eh-n' — ten!",
+                    "tip_adult": "Keep /ɛ/ short and clear so it does not sound like 'tin' or 'tan'."
+                },
+                {
+                    "id": "eng_red",
+                    "level": 1,
+                    "progression_note": "Step 4 (Easy): Rhymes with 'bed' while introducing initial 'r'.",
+                    "text": "red",
+                    "phonetic": "/rɛd/",
+                    "focus_sound": "ɛ",
+                    "meaning": "The color of a ripe tomato.",
+                    "example": "She wore a bright red shirt.",
+                    "watch_out": [
+                        "rad",
+                        "rid"
+                    ],
+                    "tip_child": "Roll gently into 'r', then say 'eh-d' — red!",
+                    "tip_adult": "Pair a clear initial /r/ with a steady /ɛ/ vowel and crisp final /d/."
+                },
+                {
+                    "id": "eng_egg",
+                    "level": 1,
+                    "progression_note": "Step 5 (Easy): Moves 'ɛ' to the very start of the word.",
+                    "text": "egg",
+                    "phonetic": "/ɛɡ/",
+                    "focus_sound": "ɛ",
+                    "meaning": "Food laid by a hen.",
+                    "example": "He ate a boiled egg.",
+                    "watch_out": [
+                        "age",
+                        "ache"
+                    ],
+                    "tip_child": "Start right on the 'eh' sound, then say 'g' — egg!",
+                    "tip_adult": "Begin directly on /ɛ/ (not the glide /eɪ/) and voice the final /ɡ/."
+                },
+                {
+                    "id": "eng_leg",
+                    "level": 1,
+                    "progression_note": "Step 6 (Easy): Pairs 'l' with the '-eg' pattern learned in 'egg'.",
+                    "text": "leg",
+                    "phonetic": "/lɛɡ/",
+                    "focus_sound": "ɛ",
+                    "meaning": "The part of the body used for walking and standing.",
+                    "example": "He kicked the ball with his right leg.",
+                    "watch_out": [
+                        "lag",
+                        "log"
+                    ],
+                    "tip_child": "Touch your tongue up for 'l', then say 'eh-g' — leg!",
+                    "tip_adult": "Keep the vowel mid-front /ɛ/, distinct from 'lag' (/æ/) and 'log' (/ɔ/)."
+                },
+                {
+                    "id": "eng_desk",
+                    "level": 2,
+                    "progression_note": "Step 7 (Medium): Adds an ending consonant blend ('-sk') after 'ɛ'.",
+                    "text": "desk",
+                    "phonetic": "/dɛsk/",
+                    "focus_sound": "ɛ",
+                    "meaning": "A table used for reading or writing.",
+                    "example": "Put your book on the desk.",
+                    "watch_out": [
+                        "disk",
+                        "dusk"
+                    ],
+                    "tip_child": "Say 'd-eh', then add a crisp 's-k' at the end — desk!",
+                    "tip_adult": "Hold the short /ɛ/ vowel cleanly and pronounce both consonants in '/sk/'."
+                },
+                {
+                    "id": "eng_step",
+                    "level": 2,
+                    "progression_note": "Step 8 (Medium): Adds a starting consonant blend ('st-') before 'ɛ'.",
+                    "text": "step",
+                    "phonetic": "/stɛp/",
+                    "focus_sound": "ɛ",
+                    "meaning": "One movement of the foot when walking.",
+                    "example": "Take one small step forward.",
+                    "watch_out": [
+                        "stop",
+                        "steep"
+                    ],
+                    "tip_child": "Blend 's-t' smoothly, then say 'eh-p' — step!",
+                    "tip_adult": "Keep the /st/ blend tight and hold the short /ɛ/ before the final /p/."
+                },
+                {
+                    "id": "eng_bread",
+                    "level": 3,
+                    "progression_note": "Step 9 (Challenge): Reading check — spelled 'ea' but still pronounced /ɛ/.",
+                    "text": "bread",
+                    "phonetic": "/brɛd/",
+                    "focus_sound": "ɛ",
+                    "meaning": "Baked food made from flour.",
+                    "example": "We bought fresh bread.",
+                    "watch_out": [
+                        "brad",
+                        "breed"
+                    ],
+                    "tip_child": "Say 'br' together, then 'eh-d' — bread!",
+                    "tip_adult": "Even though it is spelled 'ea', pronounce the vowel as short /ɛ/ (like 'bed')."
+                },
+                {
+                    "id": "eng_friend",
+                    "level": 3,
+                    "progression_note": "Step 10 (Challenge): Reading check — spelled 'ie' with blend 'fr-' and ending '-nd'.",
+                    "text": "friend",
+                    "phonetic": "/frɛnd/",
+                    "focus_sound": "ɛ",
+                    "meaning": "Someone you like and trust.",
+                    "example": "Ama is my best friend.",
+                    "watch_out": [
+                        "frond",
+                        "fiend"
+                    ],
+                    "tip_child": "Say 'fr-eh-nd' and let the 'd' finish gently — friend!",
+                    "tip_adult": "The spelling 'ie' is pronounced as a simple short /ɛ/ followed by /nd/."
+                }
+            ]
+        },
+        {
+            "unit_id": "eng-open-o",
+            "title": "Shared Sound ɔ (Open 'o' as in pot / call)",
+            "shared_symbol": "ɔ",
+            "bridge_note": "This open rounded 'ɔ' sound links directly to Twi (e.g., ɔbo) and Ga (e.g., oyiwala dɔŋŋ).",
+            "_progression_comment": "Progression: #11-13 build short 3-letter 'ɔ' words -> #14-15 add 'x' and 'sh' sounds -> #16-18 introduce long open 'ɔː' -> #19-20 add silent letters ('l' in talk) and 2 syllables (water).",
+            "words": [
+                {
+                    "id": "eng_pot",
+                    "level": 1,
+                    "progression_note": "Step 11 (Easy): Simple 3-letter starter introducing the open 'ɔ' sound.",
+                    "text": "pot",
+                    "phonetic": "/pɔt/",
+                    "focus_sound": "ɔ",
+                    "meaning": "A round container used for cooking.",
+                    "example": "Put the soup in the pot.",
+                    "watch_out": [
+                        "put",
+                        "pat"
+                    ],
+                    "tip_child": "Round your lips slightly for 'aw' and finish with a crisp 't' — pot!",
+                    "tip_adult": "Keep the vowel open and rounded (/ɔ/), clearly distinct from 'put' (/ʊ/) and 'pat' (/æ/)."
+                },
+                {
+                    "id": "eng_hot",
+                    "level": 1,
+                    "progression_note": "Step 12 (Easy): Rhymes with 'pot' to reinforce the '-ot' sound pattern.",
+                    "text": "hot",
+                    "phonetic": "/hɔt/",
+                    "focus_sound": "ɔ",
+                    "meaning": "Having a high temperature.",
+                    "example": "The tea is very hot.",
+                    "watch_out": [
+                        "hat",
+                        "hut"
+                    ],
+                    "tip_child": "Start with a gentle breath 'h', then say 'aw-t' — hot!",
+                    "tip_adult": "Release a clear initial /h/ into the open-mid rounded vowel /ɔ/."
+                },
+                {
+                    "id": "eng_dog",
+                    "level": 1,
+                    "progression_note": "Step 13 (Easy): Keeps short 'ɔ' while practicing voiced ending 'g'.",
+                    "text": "dog",
+                    "phonetic": "/dɔɡ/",
+                    "focus_sound": "ɔ",
+                    "meaning": "A loyal four-legged animal.",
+                    "example": "The friendly dog barked.",
+                    "watch_out": [
+                        "dug",
+                        "dock"
+                    ],
+                    "tip_child": "Say 'd', round your lips for 'aw', and finish with 'g' — dog!",
+                    "tip_adult": "Hold a clean /ɔ/ vowel and voice the final /ɡ/ so it does not sound like 'dock'."
+                },
+                {
+                    "id": "eng_box",
+                    "level": 2,
+                    "progression_note": "Step 14 (Medium): Adds the two-sound letter 'x' (/ks/) after 'ɔ'.",
+                    "text": "box",
+                    "phonetic": "/bɔks/",
+                    "focus_sound": "ɔ",
+                    "meaning": "A container with flat sides used for holding things.",
+                    "example": "Keep the crayons in the box.",
+                    "watch_out": [
+                        "books",
+                        "backs"
+                    ],
+                    "tip_child": "Say 'b-aw', then finish with a sharp 'k-s' sound — box!",
+                    "tip_adult": "Pair the open rounded /ɔ/ with a crisp final /ks/ cluster."
+                },
+                {
+                    "id": "eng_shop",
+                    "level": 2,
+                    "progression_note": "Step 15 (Medium): Introduces the two-letter 'sh' sound before 'ɔ'.",
+                    "text": "shop",
+                    "phonetic": "/ʃɔp/",
+                    "focus_sound": "ɔ",
+                    "meaning": "A place where you buy things.",
+                    "example": "We went to the shop for milk.",
+                    "watch_out": [
+                        "ship",
+                        "shape"
+                    ],
+                    "tip_child": "Start with a quiet 'sh', open your lips for 'aw', and end with 'p' — shop!",
+                    "tip_adult": "Combine the initial /ʃ/ with an open rounded /ɔ/ before the final /p/."
+                },
+                {
+                    "id": "eng_call",
+                    "level": 2,
+                    "progression_note": "Step 16 (Medium): Transitions from short /ɔ/ to long open /ɔː/ spelled 'al'.",
+                    "text": "call",
+                    "phonetic": "/kɔːl/",
+                    "focus_sound": "ɔ",
+                    "meaning": "To speak loudly to someone or phone them.",
+                    "example": "Please call your teacher.",
+                    "watch_out": [
+                        "coal",
+                        "cool"
+                    ],
+                    "tip_child": "Start with 'k', stretch the open 'aw' sound, then touch 'l' — call!",
+                    "tip_adult": "Use a long open-mid rounded /ɔː/, distinct from 'coal' (/oʊ/) and 'cool' (/uː/)."
+                },
+                {
+                    "id": "eng_ball",
+                    "level": 2,
+                    "progression_note": "Step 17 (Medium): Rhymes with 'call' to lock in the long '-all' pattern.",
+                    "text": "ball",
+                    "phonetic": "/bɔːl/",
+                    "focus_sound": "ɔ",
+                    "meaning": "A round object used in games.",
+                    "example": "Kick the ball across the field.",
+                    "watch_out": [
+                        "bowl",
+                        "bell"
+                    ],
+                    "tip_child": "Say 'b', open wide for 'aw', and end with 'l' — ball!",
+                    "tip_adult": "Keep the vowel open /ɔː/ rather than closing into 'bowl' (/oʊ/)."
+                },
+                {
+                    "id": "eng_door",
+                    "level": 2,
+                    "progression_note": "Step 18 (Medium): Shows long /ɔː/ spelled 'oor' instead of 'all'.",
+                    "text": "door",
+                    "phonetic": "/dɔː/",
+                    "focus_sound": "ɔ",
+                    "meaning": "An entrance that opens and closes.",
+                    "example": "Please open the door.",
+                    "watch_out": [
+                        "do",
+                        "dough"
+                    ],
+                    "tip_child": "Say 'd' and stretch a warm, open 'aw' sound — door!",
+                    "tip_adult": "Pronounce a steady long /ɔː/ vowel, avoiding 'dough' (/oʊ/) or 'do' (/uː/)."
+                },
+                {
+                    "id": "eng_talk",
+                    "level": 3,
+                    "progression_note": "Step 19 (Challenge): Reading check — silent letter 'l' before 'k'.",
+                    "text": "talk",
+                    "phonetic": "/tɔːk/",
+                    "focus_sound": "ɔ",
+                    "meaning": "To speak words to someone.",
+                    "example": "We can talk after class.",
+                    "watch_out": [
+                        "took",
+                        "tuck"
+                    ],
+                    "tip_child": "Remember the 'l' is silent — say 't-aw-k', talk!",
+                    "tip_adult": "Keep the 'l' silent and sustain the open rounded /ɔː/ before /k/."
+                },
+                {
+                    "id": "eng_water",
+                    "level": 3,
+                    "progression_note": "Step 20 (Challenge): First 2-syllable word with stressed 'ɔː' on the first beat.",
+                    "text": "water",
+                    "phonetic": "/ˈwɔːtə/",
+                    "focus_sound": "ɔ",
+                    "meaning": "The clear liquid we drink every day.",
+                    "example": "Drink clean water every day.",
+                    "watch_out": [
+                        "waiter",
+                        "weather"
+                    ],
+                    "tip_child": "Break it into two beats: 'waw-ter' — water!",
+                    "tip_adult": "Stress the first syllable with a clear rounded /ɔː/ ('waw-ter')."
+                }
+            ]
+        }
+    ]
+}
